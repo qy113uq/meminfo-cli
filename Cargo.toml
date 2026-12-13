@@ -1,0 +1,17 @@
+[package]
+name = "meminfo-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["qy113uq"]
+license = "MIT"
+description = "Report Linux memory pressure from /proc/meminfo with thresholds."
+
+[lib]
+name = "meminfo"
+path = "src/lib.rs"
+
+[[bin]]
+name = "meminfo"
+path = "src/main.rs"
+
+[dependencies]
